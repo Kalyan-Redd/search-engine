@@ -57,4 +57,4 @@ It crawls up to 50 pages and prints the results of some test searches.
 
 ## Screenshot
 
-![Search results for "web"](screenshots/results.png)
+![Search results for "web"](screenshots/results.png.png)

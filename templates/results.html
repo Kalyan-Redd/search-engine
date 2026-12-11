@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Results for {{q}}</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+        <a href="/">&larr; New search</a>
+
+        <form action="search" method="get">
+            <input name="q" type="text" value="{{q}}">
+            <button type="submit">Search</button>
+        </form>
+
+        {% if suggestion %}
+            <p>Did you mean: <a href="/search?q={{suggestion}}">{{suggestion}}</a>?</p>
+        {% endif %}
+
+        <p>{{results|length}} results found</p>
+
+        {% for r in results %}
+            <div class="result">
+                <a href="{{r.url}}">{{r.title}}</a>
+                <p class="url">{{r.url}}</p>
+                <p>{{r.teaser|safe}}</p>
+            </div>
+        {% endfor %}
+    </body>
+</html>

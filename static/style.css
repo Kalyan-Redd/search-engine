@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 40px auto;
+    background: #f5f5f5;
+}
+
+.start {
+    text-align: center;
+    margin-top: 150px;
+}
+
+input {
+    width: 400px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #2a6ad8;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.result {
+    background: white;
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.url {
+    color: green;
+    font-size: 13px;
+}
+
+/* the search words in the teaser */
+.match {
+    background: yellow;
+    font-weight: bold;
+}

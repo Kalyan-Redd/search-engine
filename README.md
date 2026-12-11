@@ -31,9 +31,7 @@ A small search engine that crawls one website and lets you search it in the brow
    ```
 4. Open http://127.0.0.1:5000 in the browser and search.
 
-Note: the crawler stops after 200 pages so the crawl finishes quickly.
-To crawl more pages, change the number 200 in `crawler.py`.
-The CERN start URL uses `http://` because the HTTPS certificate of that site has expired.
+
 
 ## Week 1: in-memory index (`week1_index.py`)
 

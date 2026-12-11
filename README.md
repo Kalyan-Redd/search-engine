@@ -37,7 +37,7 @@ The CERN start URL uses `http://` because the HTTPS certificate of that site has
 
 ## Week 1: in-memory index (`week1_index.py`)
 
-Before using Whoosh, we built a simple index in memory:
+Before using Whoosh, I built a simple index in memory:
 a dictionary with **words as keys** and **lists of URLs** as values.
 The function `search(["word1", "word2"])` returns the URLs of all pages
 that contain all the words. In Week 2 this was replaced by the Whoosh index.
